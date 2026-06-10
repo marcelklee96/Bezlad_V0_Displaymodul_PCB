@@ -1274,6 +1274,18 @@
 		(layer "User.3")
 		(uuid "713c678d-9778-4094-ae52-06dba4e9617c")
 	)
+	(gr_text "${GIT_HASH}"
+		(at 119.91 52.64 0)
+		(layer "F.SilkS")
+		(uuid "1090e32c-296e-4627-809d-7cf37affd58c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom mirror)
+		)
+	)
 	(gr_text "Displayplatine V0.3"
 		(at 142.47 56.84 0)
 		(layer "B.SilkS")
