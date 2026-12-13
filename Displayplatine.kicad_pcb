@@ -839,7 +839,7 @@
 			(uuid "0d05fd5e-df80-404b-8c80-fa8499cd1b67")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/MCKDev/Documents/KiCad/9.0/downloads/FFC2B35-06-G/3D/FFC2B35-06-G.stp"
+		(model "C:/Users/MCKDev/Documents/KiCad/10.0/downloads/FFC2B35-06-G/3D/FFC2B35-06-G.stp"
 			(offset
 				(xyz 0 -1.460000016 0.009999999626)
 			)
