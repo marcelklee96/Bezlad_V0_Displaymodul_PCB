@@ -4,6 +4,10 @@
 	(generator_version "9.0")
 	(uuid "e6f21562-868a-4a6d-a3f6-f472e0701c6a")
 	(paper "A4")
+	(title_block
+		(title "Displayplatine")
+		(rev "1.0")
+	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x04_Socket"
 			(pin_names
